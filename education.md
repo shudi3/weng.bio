@@ -20,7 +20,7 @@
 
 #### Research Visit
 
-- **Imperial College London** (Upcoming), London, United Kingdom 
+- **Imperial College London** (Upcoming), London, United Kingdom
   Information Processing and Communications Lab.  
   Host: [Prof. Deniz Gündüz](https://www.imperial.ac.uk/information-processing-and-communications-lab/people/deniz/) (*IEEE Fellow*).
 
