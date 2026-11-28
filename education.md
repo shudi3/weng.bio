@@ -21,10 +21,12 @@
 #### Research Visit
 
 - **Imperial College London** (Upcoming), London, United Kingdom <!-- , *Jun. 2027–Nov. 2027*  -->
+  
   Information Processing and Communications Lab.  
   Host: [Prof. Deniz Gündüz](https://www.imperial.ac.uk/information-processing-and-communications-lab/people/deniz/) (*IEEE Fellow*).
 
 - **Chalmers University of Technology** (Upcoming), Gothenburg, Sweden <!-- , *Feb. 2027–Mar. 2027*   -->
+  
   Communication System Group.  
   Host: [Prof. Henk Wymeersch](https://sites.google.com/site/hwymeers/) (*IEEE Fellow*).
 
