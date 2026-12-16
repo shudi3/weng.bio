@@ -1,6 +1,6 @@
 ## Education
 
-#### Degree
+#### Degrees
 
 - **KTH Royal Institute of Technology**, Stockholm, Sweden, *2023–2027*  
   Ph.D. in Electrical Engineering, Department of Information Science and Engineering (ISE).  
@@ -18,13 +18,13 @@
   Exchange Student. 
 -->
 
-#### Research Visit
+#### Research Visits
 
-- **Imperial College London** (Upcoming), London, United Kingdom, *Jun.–Nov. 2027*  
+- **Imperial College London**, London, United Kingdom, *Jun.–Nov. 2027*  
   Information Processing and Communications Lab.  
   Host: [Prof. Deniz Gündüz](https://www.imperial.ac.uk/information-processing-and-communications-lab/people/deniz/) (*IEEE Fellow*).
 
-- **Chalmers University of Technology** (Upcoming), Gothenburg, Sweden, *Feb.–Mar. 2027*  
+- **Chalmers University of Technology**, Gothenburg, Sweden, *Feb.–Mar. 2027*  
   Communication System Group.  
   Host: [Prof. Henk Wymeersch](https://sites.google.com/site/hwymeers/) (*IEEE Fellow*).
 
