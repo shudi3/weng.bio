@@ -12,7 +12,7 @@
 
   [Sustainable Cyber-Physical Software-Defined System Slicing (SUCCESS) Workshop](https://ebjornson.com/success/), *2026*.
 
-- ** **
+- **TPC Member**
 
   [The 23rd International Conference on Wireless and Mobile Communications (ICWMC 2027)](https://www.iaria.org/conferences2027/ICWMC27.html), *2027*
 
